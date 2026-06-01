@@ -11,7 +11,7 @@ Get free credentials at [https://app.scraping-bot.io/register](https://app.scrap
   "mcpServers": {
     "scraping-bot": {
       "command": "npx",
-      "args": ["-y", "@scraping-bot/mcp-server"],
+      "args": ["-y", "github:Sene/scraping-bot-mcp"],
       "env": {
         "SCRAPING_BOT_USERNAME": "your-username",
         "SCRAPING_BOT_API_KEY": "your-api-key"
