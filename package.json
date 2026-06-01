@@ -1,0 +1,17 @@
+{
+  "name": "scraping-bot-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the scraping-bot.io web scraping API — use Claude to scrape any website",
+  "type": "module",
+  "main": "index.js",
+  "bin": { "scraping-bot-mcp": "index.js" },
+  "scripts": { "start": "node index.js" },
+  "keywords": ["mcp", "scraping", "web-scraping", "claude", "ai", "claude-desktop", "model-context-protocol", "scrapebot"],
+  "author": "ScrapingBot <support@scraping-bot.io> (https://scraping-bot.io)",
+  "license": "MIT",
+  "homepage": "https://scraping-bot.io/mcp",
+  "repository": { "type": "git", "url": "https://github.com/scrapingbot/mcp-server.git" },
+  "bugs": { "url": "https://github.com/scrapingbot/mcp-server/issues", "email": "support@scraping-bot.io" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.0" },
+  "engines": { "node": ">=18" }
+}
